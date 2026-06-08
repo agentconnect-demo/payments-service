@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.sim-state.json
+.DS_Store
