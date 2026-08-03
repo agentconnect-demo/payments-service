@@ -23,6 +23,7 @@ npm test
 npm run sim -- create --customer 4821 --amount 4999
 npm run sim -- submit
 npm run sim -- retry
+npm run sim -- state   # inspect the current charge + keyring state
 ```
 
 Key rotation and debugging: see [docs/runbook.md](docs/runbook.md).
