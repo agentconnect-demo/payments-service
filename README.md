@@ -10,7 +10,7 @@ submission, and retry handling against the sandbox card gateway.
 | `src/signing/` | Keyring, epoch rotation, request signing / re-signing |
 | `src/gateway/` | Sandbox gateway client (production verification semantics) |
 | `src/charges/` | Charge creation and the retry path |
-| `scripts/simulate.ts` | Charge lifecycle simulator CLI |
+| `scripts/simulate.ts` | Charge lifecycle simulator CLI (create / submit / retry / rotate / state) |
 | `docs/runbook.md` | Ops runbook (key rotation, debugging) |
 
 ## Quickstart
