@@ -63,7 +63,7 @@ switch (cmd) {
   }
   case "retry": {
     const request = JSON.parse(readFileSync(STATE, "utf8")) as ChargeRequest;
-    report(await retryCharge(gateway, keyring, request, backoffPlan(request.attempt)));
+    report(await retryCharge(gateway, request, backoffPlan(request.attempt)));
     break;
   }
   case "rotate": {
